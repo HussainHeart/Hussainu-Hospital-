@@ -1,5 +1,5 @@
 Structure
-Foodie - Online Food Ordering System
+HussainX- Hospital
 │
 ├── 1. Project Title
 ├── 2. Project Description
